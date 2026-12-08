@@ -4,7 +4,7 @@
 To perform an end-to-end analysis of global demographics, economic performance (GNP per capita), urbanization patterns, and linguistic diversity across **239 countries and territories** and **4,079 cities**. The objective is to identify regional population concentrations, evaluate urbanization trends, and shortlist high-potential English-speaking target markets for global business expansion.
 
 ### Dataset used
-* [Dataset (world wide project.xlsx)](world%20wide%20project.xlsx)
+* [Dataset (WORLD ANALYTICS.xlsx)](WORLD%20ANALYTICS.xlsx)
 
 ### Questions (KPIs)
 * What is the total global population, country count, average life expectancy, average GNP per capita, urban population share, and total estimated language speakers?
@@ -16,9 +16,9 @@ To perform an end-to-end analysis of global demographics, economic performance (
 ### Dashboard Interface & SQL Script
 * [Interactive Power BI File (.pbix)](World_Analysis.pbix)
 * [MySQL Database & Analytical Queries (.sql)](World_Analysis.sql)
-  
+
 ### Process
-Firstly, cleaned and standardized all three tables (`Country`, `City`, and `CountryLanguage`) inside **Microsoft Excel** (`world wide project.xlsx`), preserving Namibia's `'NA'` ISO-2 country code, handling missing values, documenting the schema in the Data Dictionary, and calculating derived metrics (`GNPPerCapita`, `PopulationDensity`, and `GNPGrowthPct`). Next, designed a relational database in **MySQL** with primary and foreign key constraints, executed 10 analytical SQL queries (using joins, subqueries, and `RANK()` window functions), and created the consolidated `vw_country_summary` view. Finally, built a Star Schema data model in **Power BI** with custom DAX measures, synced Continent and Region slicers, and designed a **5-page interactive dashboard** including a single-country **Drill-through** page.
+Firstly, cleaned and standardized all three tables (`Country`, `City`, and `CountryLanguage`) inside **Microsoft Excel** (`WORLD ANALYTICS.xlsx`), preserving Namibia's `'NA'` ISO-2 country code, handling missing values, documenting the schema in the Data Dictionary, and calculating derived metrics (`GNPPerCapita`, `PopulationDensity`, and `GNPGrowthPct`). Next, designed a relational database in **MySQL** with primary and foreign key constraints, executed 10 analytical SQL queries (using joins, subqueries, and `RANK()` window functions), and created the consolidated `vw_country_summary` view. Finally, built a Star Schema data model in **Power BI** with custom DAX measures, synced Continent and Region slicers, and designed a **5-page interactive dashboard** including a single-country **Drill-through** page.
 
 ### Dashboard Images
 
