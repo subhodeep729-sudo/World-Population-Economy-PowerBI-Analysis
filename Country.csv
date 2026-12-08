@@ -1,0 +1,240 @@
+﻿Code,Name,Continent,Region,SurfaceArea,IndepYear,Population,LifeExpectancy,GNP,GNPOld,LocalName,GovernmentForm,HeadOfState,Capital,Code2,GNP  Per  Capital,Population Density,GNP growth % (GNP vs GNPOld),Status,Capital City Name,Flag-Column
+ABW,Aruba,North America,Caribbean,193,,103000,78.4,828,793,Aruba,Nonmetropolitan Territory of The Netherlands,Beatrix,129,AW,8038.834951,533.6787565,4%,Territory,Oranjestad,IndepYear:0 
+AFG,Afghanistan,Asia,Southern and Central Asia,652090,1919,22720000,45.9,5976,,Afganistan/Afqanestan,Islamic Emirate,Mohammad Omar,1,AF,263.028169,34.84181631, ,Independent,Kabul,GNPOld:0
+AGO,Angola,Africa,Central Africa,1246700,1975,12878000,38.3,6648,7984,Angola,Republic,José Eduardo dos Santos,56,AO,516.2292281,10.32967033,-17%,Independent,Luanda,All Clean
+AIA,Anguilla,North America,Caribbean,96,,8000,76.1,63.2,,Anguilla,Dependent Territory of the UK,Elisabeth II,62,AI,7900,83.33333333, ,Territory,The Valley,IndepYear:0 GNPOld:0
+ALB,Albania,Europe,Southern Europe,28748,1912,3401200,71.6,3205,2500,Shqipëria,Republic,Rexhep Mejdani,34,AL,942.3144772,118.310839,28%,Independent,Tirana,All Clean
+AND,Andorra,Europe,Southern Europe,468,1278,78000,83.5,1630,,Andorra,Parliamentary Coprincipality,,55,AD,20897.4359,166.6666667, ,Independent,Andorra la Vella,GNPOld:0
+ANT,Netherlands Antilles,North America,Caribbean,800,,217000,74.7,1941,,Nederlandse Antillen,Nonmetropolitan Territory of The Netherlands,Beatrix,33,AN,8944.700461,271.25, ,Territory,Willemstad,IndepYear:0 GNPOld:0
+ARE,United Arab Emirates,Asia,Middle East,83600,1971,2441000,74.1,37966,36846,Al-Imarat al-´Arabiya al-Muttahida,Emirate Federation,Zayid bin Sultan al-Nahayan,65,AE,15553.4617,29.19856459,3%,Independent,Abu Dhabi,All Clean
+ARG,Argentina,South America,South America,2780400,1816,37032000,75.1,340238,323310,Argentina,Federal Republic,Fernando de la Rúa,69,AR,9187.675524,13.31894691,5%,Independent,Buenos Aires,All Clean
+ARM,Armenia,Asia,Middle East,29800,1991,3520000,66.4,1813,1627,Hajastan,Republic,Robert Kotšarjan,126,AM,515.0568182,118.1208054,11%,Independent,Yerevan,All Clean
+ASM,American Samoa,Oceania,Polynesia,199,,68000,75.1,334,,Amerika Samoa,US Territory,George W. Bush,54,AS,4911.764706,341.7085427, ,Territory,Fagatogo,IndepYear:0 GNPOld:0
+ATA,Antarctica,Antarctica,Antarctica,13120000,,,,,,–,Co-administrated,,,AQ, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+ATF,French Southern territories,Antarctica,Antarctica,7780,,,,,,Terres australes françaises,Nonmetropolitan Territory of France,Jacques Chirac,,TF, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+ATG,Antigua and Barbuda,North America,Caribbean,442,1981,68000,70.5,612,584,Antigua and Barbuda,Constitutional Monarchy,Elisabeth II,63,AG,9000,153.8461538,5%,Independent,Saint John´s,All Clean
+AUS,Australia,Oceania,Australia and New Zealand,7741220,1901,18886000,79.8,351182,392911,Australia,"Constitutional Monarchy, Federation",Elisabeth II,135,AU,18594.83215,2.439667133,-11%,Independent,Canberra,All Clean
+AUT,Austria,Europe,Western Europe,83859,1918,8091800,77.7,211860,206025,Österreich,Federal Republic,Thomas Klestil,1523,AT,26182.06085,96.49292264,3%,Independent,Wien,All Clean
+AZE,Azerbaijan,Asia,Middle East,86600,1991,7734000,62.9,4127,4100,Azärbaycan,Federal Republic,Heydär Äliyev,144,AZ,533.6177916,89.30715935,1%,Independent,Baku,All Clean
+BDI,Burundi,Africa,Eastern Africa,27834,1962,6695000,46.2,903,982,Burundi/Uburundi,Republic,Pierre Buyoya,552,BI,134.8767737,240.5331609,-8%,Independent,Bujumbura,All Clean
+BEL,Belgium,Europe,Western Europe,30518,1830,10239000,77.8,249704,243948,België/Belgique,"Constitutional Monarchy, Federation",Albert II,179,BE,24387.53785,335.506914,2%,Independent,Bruxelles [Brussel],All Clean
+BEN,Benin,Africa,Western Africa,112622,1960,6097000,50.2,2357,2141,Bénin,Republic,Mathieu Kérékou,187,BJ,386.5835657,54.13684715,10%,Independent,Porto-Novo,All Clean
+BFA,Burkina Faso,Africa,Western Africa,274000,1960,11937000,46.7,2425,2201,Burkina Faso,Republic,Blaise Compaoré,549,BF,203.1498702,43.56569343,10%,Independent,Ouagadougou,All Clean
+BGD,Bangladesh,Asia,Southern and Central Asia,143998,1971,129155000,60.2,32852,31966,Bangladesh,Republic,Shahabuddin Ahmad,150,BD,254.3610391,896.9221795,3%,Independent,Dhaka,All Clean
+BGR,Bulgaria,Europe,Eastern Europe,110994,1908,8190900,70.9,12178,10169,Balgarija,Republic,Petar Stojanov,539,BG,1486.771905,73.79588086,20%,Independent,Sofija,All Clean
+BHR,Bahrain,Asia,Middle East,694,1971,617000,73,6366,6097,Al-Bahrayn,Monarchy (Emirate),Hamad ibn Isa al-Khalifa,149,BH,10317.66613,889.0489914,4%,Independent,al-Manama,All Clean
+BHS,Bahamas,North America,Caribbean,13878,1973,307000,71.1,3527,3347,The Bahamas,Constitutional Monarchy,Elisabeth II,148,BS,11488.59935,22.12134313,5%,Independent,Nassau,All Clean
+BIH,Bosnia and Herzegovina,Europe,Southern Europe,51197,1992,3972000,71.5,2841,,Bosna i Hercegovina,Federal Republic,Ante Jelavic,201,BA,715.2567976,77.58267086, ,Independent,Sarajevo,GNPOld:0
+BLR,Belarus,Europe,Eastern Europe,207600,1991,10236000,68,13714,,Belarus,Republic,Aljaksandr Lukašenka,3520,BY,1339.781165,49.30635838, ,Independent,Minsk,GNPOld:0
+BLZ,Belize,North America,Central America,22696,1981,241000,70.9,630,616,Belize,Constitutional Monarchy,Elisabeth II,185,BZ,2614.107884,10.61861121,2%,Independent,Belmopan,All Clean
+BMU,Bermuda,North America,North America,53,,65000,76.9,2328,2190,Bermuda,Dependent Territory of the UK,Elisabeth II,191,BM,35815.38462,1226.415094,6%,Territory,Hamilton,IndepYear:0 
+BOL,Bolivia,South America,South America,1098581,1825,8329000,63.7,8571,7967,Bolivia,Republic,Hugo Bánzer Suárez,194,BO,1029.055109,7.581598444,8%,Independent,La Paz,All Clean
+BRA,Brazil,South America,South America,8547403,1822,170115000,62.9,776739,804108,Brasil,Federal Republic,Fernando Henrique Cardoso,211,BR,4565.964201,19.90253648,-3%,Independent,Brasília,All Clean
+BRB,Barbados,North America,Caribbean,430,1966,270000,73,2223,2186,Barbados,Constitutional Monarchy,Elisabeth II,174,BB,8233.333333,627.9069767,2%,Independent,Bridgetown,All Clean
+BRN,Brunei,Asia,Southeast Asia,5765,1984,328000,73.6,11705,12460,Brunei Darussalam,Monarchy (Sultanate),Haji Hassan al-Bolkiah,538,BN,35685.97561,56.89505637,-6%,Independent,Bandar Seri Begawan,All Clean
+BTN,Bhutan,Asia,Southern and Central Asia,47000,1910,2124000,52.4,372,383,Druk-Yul,Monarchy,Jigme Singye Wangchuk,192,BT,175.1412429,45.19148936,-3%,Independent,Thimphu,All Clean
+BVT,Bouvet Island,Antarctica,Antarctica,59,,,,,,Bouvetøya,Dependent Territory of Norway,Harald V,,BV, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+BWA,Botswana,Africa,Southern Africa,581730,1966,1622000,39.3,4834,4935,Botswana,Republic,Festus G. Mogae,204,BW,2980.27127,2.788235092,-2%,Independent,Gaborone,All Clean
+CAF,Central African Republic,Africa,Central Africa,622984,1960,3615000,44,1054,993,Centrafrique/Bê-Afrîka,Republic,Ange-Félix Patassé,1889,CF,291.5629322,5.802717245,6%,Independent,Bangui,All Clean
+CAN,Canada,North America,North America,9970610,1867,31147000,79.4,598862,625626,Canada,"Constitutional Monarchy, Federation",Elisabeth II,1822,CA,19226.95605,3.123881087,-4%,Independent,Ottawa,All Clean
+CCK,Cocos (Keeling) Islands,Oceania,Australia and New Zealand,14,,600,79.8,28,26.6,Cocos (Keeling) Islands,Territory of Australia,Elisabeth II,2317,CC,46666.66667,42.85714286,5%,Territory,West Island,IndepYear:0 
+CHE,Switzerland,Europe,Western Europe,41284,1499,7160400,79.6,264478,256092,Schweiz/Suisse/Svizzera/Svizra,Federation,Adolf Ogi,3248,CH,36936.20468,173.4424959,3%,Independent,Bern,All Clean
+CHL,Chile,South America,South America,756626,1810,15211000,75.7,72949,75780,Chile,Republic,Ricardo Lagos Escobar,554,CL,4795.805667,20.10372364,-4%,Independent,Santiago de Chile,All Clean
+CHN,China,Asia,Eastern Asia,9572900,1949,1277558000,71.4,982268,917719,Zhongquo,People'sRepublic,Jiang Zemin,1891,CN,768.8637228,133.4556926,7%,Independent,Peking,All Clean
+CIV,Côte d’Ivoire,Africa,Western Africa,322463,1960,14786000,45.2,11345,10285,Côte d’Ivoire,Republic,Laurent Gbagbo,2814,CI,767.2798593,45.85332271,10%,Independent,Yamoussoukro,All Clean
+CMR,Cameroon,Africa,Central Africa,475442,1960,15085000,54.8,9174,8596,Cameroun/Cameroon,Republic,Paul Biya,1804,CM,608.1537952,31.72837065,7%,Independent,Yaoundé,All Clean
+COD,"Congo, The Democratic Republic of the",Africa,Central Africa,2344858,1960,51654000,48.8,6964,2474,République Démocratique du Congo,Republic,Joseph Kabila,2298,CD,134.8201495,22.02862604,181%,Independent,Kinshasa,All Clean
+COG,Congo,Africa,Central Africa,342000,1960,2943000,47.4,2108,2287,Congo,Republic,Denis Sassou-Nguesso,2296,CG,716.2759089,8.605263158,-8%,Independent,Brazzaville,All Clean
+COK,Cook Islands,Oceania,Polynesia,236,1965,20000,71.1,100,,The Cook Islands,Nonmetropolitan Territory of New Zealand,Elisabeth II,583,CK,5000,84.74576271, ,Independent,Avarua,GNPOld:0
+COL,Colombia,South America,South America,1138914,1810,42321000,70.3,102896,105116,Colombia,Republic,Andrés Pastrana Arango,2257,CO,2431.322511,37.15908313,-2%,Independent,Santafé de Bogotá,All Clean
+COM,Comoros,Africa,Eastern Africa,1862,1975,578000,60,4401,4361,Komori/Comores,Republic,Azali Assoumani,2295,KM,7614.186851,310.4189044,1%,Independent,Moroni,All Clean
+CPV,Cape Verde,Africa,Western Africa,4033,1975,428000,68.9,435,420,Cabo Verde,Republic,António Mascarenhas Monteiro,1859,CV,1016.35514,106.1244731,4%,Independent,Praia,All Clean
+CRI,Costa Rica,North America,Central America,51100,1821,4023000,75.8,10226,9757,Costa Rica,Republic,Miguel Ángel Rodríguez Echeverría,584,CR,2541.884166,78.72798434,5%,Independent,San José,All Clean
+CUB,Cuba,North America,Caribbean,110861,1902,11201000,76.2,17843,18862,Cuba,Socialistic Republic,Fidel Castro Ruz,2413,CU,1592.982769,101.036433,-5%,Independent,La Habana,All Clean
+CXR,Christmas Island,Oceania,Australia and New Zealand,135,,2500,79.8,30,28.5,Christmas Island,Territory of Australia,Elisabeth II,1791,CX,12000,18.51851852,5%,Territory,Flying Fish Cove,IndepYear:0 
+CYM,Cayman Islands,North America,Caribbean,264,,38000,78.9,1263,1186,Cayman Islands,Dependent Territory of the UK,Elisabeth II,553,KY,33236.84211,143.9393939,6%,Territory,George Town,IndepYear:0 
+CYP,Cyprus,Asia,Middle East,9251,1960,754700,76.7,9333,8246,Kýpros/Kibris,Republic,Glafkos Klerides,2430,CY,12366.50325,81.58036969,13%,Independent,Nicosia,All Clean
+CZE,Czech Republic,Europe,Eastern Europe,78866,1993,10278100,74.5,55017,52037,¸esko,Republic,Václav Havel,3339,CZ,5352.837587,130.3235868,6%,Independent,Praha,All Clean
+DEU,Germany,Europe,Western Europe,357022,1955,82164700,77.4,2133367,2102826,Deutschland,Federal Republic,Johannes Rau,3068,DE,25964.52004,230.1390391,1%,Independent,Berlin,All Clean
+DJI,Djibouti,Africa,Eastern Africa,23200,1977,638000,50.8,382,373,Djibouti/Jibuti,Republic,Ismail Omar Guelleh,585,DJ,598.7460815,27.5,2%,Independent,Djibouti,All Clean
+DMA,Dominica,North America,Caribbean,751,1978,71000,73.4,256,243,Dominica,Republic,Vernon Shaw,586,DM,3605.633803,94.54061252,5%,Independent,Roseau,All Clean
+DNK,Denmark,Europe,Nordic Countries,43094,800,5330000,76.5,174099,169264,Danmark,Constitutional Monarchy,Margrethe II,3315,DK,32663.97749,123.6831113,3%,Independent,København,All Clean
+DOM,Dominican Republic,North America,Caribbean,48511,1844,8495000,73.2,15846,15076,República Dominicana,Republic,Hipólito Mejía Domínguez,587,DO,1865.332549,175.1149224,5%,Independent,Santo Domingo de Guzmán,All Clean
+DZA,Algeria,Africa,Northern Africa,2381741,1962,31471000,69.7,49982,46966,Al-Jaza’ir/Algérie,Republic,Abdelaziz Bouteflika,35,DZ,1588.192304,13.21344344,6%,Independent,Alger,All Clean
+ECU,Ecuador,South America,South America,283561,1822,12646000,71.1,19770,19769,Ecuador,Republic,Gustavo Noboa Bejarano,594,EC,1563.340187,44.59710609,0%,Independent,Quito,All Clean
+EGY,Egypt,Africa,Northern Africa,1001449,1922,68470000,63.3,82710,75617,Misr,Republic,Hosni Mubarak,608,EG,1207.974295,68.37093052,9%,Independent,Cairo,All Clean
+ERI,Eritrea,Africa,Eastern Africa,117600,1993,3850000,55.8,650,755,Ertra,Republic,Isayas Afewerki [Isaias Afwerki],652,ER,168.8311688,32.73809524,-14%,Independent,Asmara,All Clean
+ESH,Western Sahara,Africa,Northern Africa,266000,1976,293000,49.8,60,,As-Sahrawiya,Occupied by Marocco,Mohammed Abdel Aziz,2453,EH,204.778157,1.101503759, ,Independent,El-Aaiún,GNPOld:0
+ESP,Spain,Europe,Southern Europe,505992,1492,39441700,78.8,553233,532031,España,Constitutional Monarchy,Juan Carlos I,653,ES,14026.60129,77.94925611,4%,Independent,Madrid,All Clean
+EST,Estonia,Europe,Baltic Countries,45227,1991,1439200,69.5,5328,3371,Eesti,Republic,Lennart Meri,3791,EE,3702.056698,31.82169943,58%,Independent,Tallinn,All Clean
+ETH,Ethiopia,Africa,Eastern Africa,1104300,1941,62565000,45.2,6353,6180,YeItyop´iya,Republic,Negasso Gidada,756,ET,101.5423959,56.65580005,3%,Independent,Addis Abeba,All Clean
+FIN,Finland,Europe,Nordic Countries,338145,1917,5171300,77.4,121914,119833,Suomi,Republic,Tarja Halonen,3236,FI,23575.11651,15.29314347,2%,Independent,Helsinki [Helsingfors],All Clean
+FJI,Fiji Islands,Oceania,Melanesia,18274,1970,817000,67.9,1536,2149,Fiji Islands,Republic,Josefa Iloilo,764,FJ,1880.04896,44.70832877,-29%,Independent,Suva,All Clean
+FLK,Falkland Islands,South America,South America,12173,,2000,77.7,105,99.8,Falkland Islands,Dependent Territory of the UK,Elisabeth II,763,FK,52500,0.164298037,5%,Territory,Stanley,IndepYear:0 
+FRA,France,Europe,Western Europe,551500,843,59225700,78.8,1424285,1392448,France,Republic,Jacques Chirac,2974,FR,24048.4283,107.3902085,2%,Independent,Paris,All Clean
+FRO,Faroe Islands,Europe,Nordic Countries,1399,,43000,78.4,1471,1397.5,Føroyar,Part of Denmark,Margrethe II,901,FO,34209.30233,30.73624017,5%,Territory,Tórshavn,IndepYear:0 
+FSM,"Micronesia, Federated States of",Oceania,Micronesia,702,1990,119000,68.6,212,,Micronesia,Federal Republic,Leo A. Falcam,2689,FM,1781.512605,169.5156695, ,Independent,Palikir,GNPOld:0
+GAB,Gabon,Africa,Central Africa,267668,1960,1226000,50.1,5493,5279,Le Gabon,Republic,Omar Bongo,902,GA,4480.424144,4.58030097,4%,Independent,Libreville,All Clean
+GBR,United Kingdom,Europe,British Islands,242900,1066,59623400,77.7,1378330,1296830,United Kingdom,Constitutional Monarchy,Elisabeth II,456,GB,23117.26604,245.4648003,6%,Independent,London,All Clean
+GEO,Georgia,Asia,Middle East,69700,1991,4968000,64.5,6064,5924,Sakartvelo,Republic,Eduard Ševardnadze,905,GE,1220.611916,71.276901,2%,Independent,Tbilisi,All Clean
+GHA,Ghana,Africa,Western Africa,238533,1957,20212000,57.4,7137,6884,Ghana,Republic,John Kufuor,910,GH,353.1070651,84.73460695,4%,Independent,Accra,All Clean
+GIB,Gibraltar,Europe,Southern Europe,6,,25000,79,258,,Gibraltar,Dependent Territory of the UK,Elisabeth II,915,GI,10320,4166.666667, ,Territory,Gibraltar,IndepYear:0 GNPOld:0
+GIN,Guinea,Africa,Western Africa,245857,1958,7430000,45.6,2352,2383,Guinée,Republic,Lansana Conté,926,GN,316.5545087,30.22081942,-1%,Independent,Conakry,All Clean
+GLP,Guadeloupe,North America,Caribbean,1705,,456000,77,3501,,Guadeloupe,Overseas Department of France,Jacques Chirac,919,GP,7677.631579,267.4486804, ,Territory,Basse-Terre,IndepYear:0 GNPOld:0
+GMB,Gambia,Africa,Western Africa,11295,1965,1305000,53.2,320,325,The Gambia,Republic,Yahya Jammeh,904,GM,245.210728,115.5378486,-2%,Independent,Banjul,All Clean
+GNB,Guinea-Bissau,Africa,Western Africa,36125,1974,1213000,49,293,272,Guiné-Bissau,Republic,Kumba Ialá,927,GW,241.5498763,33.57785467,8%,Independent,Bissau,All Clean
+GNQ,Equatorial Guinea,Africa,Central Africa,28051,1968,453000,53.6,283,542,Guinea Ecuatorial,Republic,Teodoro Obiang Nguema Mbasogo,2972,GQ,624.7240618,16.14915689,-48%,Independent,Malabo,All Clean
+GRC,Greece,Europe,Southern Europe,131626,1830,10545700,78.4,120724,119946,Elláda,Republic,Kostis Stefanopoulos,2401,GR,11447.69906,80.11866956,1%,Independent,Athenai,All Clean
+GRD,Grenada,North America,Caribbean,344,1974,94000,64.5,318,,Grenada,Constitutional Monarchy,Elisabeth II,916,GD,3382.978723,273.255814, ,Independent,Saint George´s,GNPOld:0
+GRL,Greenland,North America,North America,2166090,,56000,68.1,1100,1045,Kalaallit Nunaat/Grønland,Part of Denmark,Margrethe II,917,GL,19642.85714,0.025853035,5%,Territory,Nuuk,IndepYear:0 
+GTM,Guatemala,North America,Central America,108889,1821,11385000,66.2,19008,17797,Guatemala,Republic,Alfonso Portillo Cabrera,922,GT,1669.565217,104.5560158,7%,Independent,Ciudad de Guatemala,All Clean
+GUF,French Guiana,South America,South America,90000,,181000,76.1,681,,Guyane française,Overseas Department of France,Jacques Chirac,3014,GF,3762.430939,2.011111111, ,Territory,Cayenne,IndepYear:0 GNPOld:0
+GUM,Guam,Oceania,Micronesia,549,,168000,77.8,1197,1136,Guam,US Territory,George W. Bush,921,GU,7125,306.010929,5%,Territory,Agaña,IndepYear:0 
+GUY,Guyana,South America,South America,214969,1966,861000,64,722,743,Guyana,Republic,Bharrat Jagdeo,928,GY,838.5598142,4.005228661,-3%,Independent,Georgetown,All Clean
+HKG,Hong Kong,Asia,Eastern Asia,1075,,6782000,79.5,166448,173610,Xianggang/Hong Kong,Special Administrative Region of China,Jiang Zemin,937,HK,24542.6128,6308.837209,-4%,Territory,Victoria,IndepYear:0 
+HMD,Heard Island and McDonald Islands,Antarctica,Antarctica,359,,,,,,Heard and McDonald Islands,Territory of Australia,Elisabeth II,,HM, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+HND,Honduras,North America,Central America,112088,1838,6485000,69.9,5333,4697,Honduras,Republic,Carlos Roberto Flores Facussé,933,HN,822.3592907,57.85632717,14%,Independent,Tegucigalpa,All Clean
+HRV,Croatia,Europe,Southern Europe,56538,1991,4473000,73.7,20208,19300,Hrvatska,Republic,Štipe Mesic,2409,HR,4517.773307,79.11493155,5%,Independent,Zagreb,All Clean
+HTI,Haiti,North America,Caribbean,27750,1804,8222000,49.2,3459,3107,Haïti/Dayti,Republic,Jean-Bertrand Aristide,929,HT,420.7005595,296.2882883,11%,Independent,Port-au-Prince,All Clean
+HUN,Hungary,Europe,Eastern Europe,93030,1918,10043200,71.4,48267,45914,Magyarország,Republic,Ferenc Mádl,3483,HU,4805.938346,107.9565731,5%,Independent,Budapest,All Clean
+IDN,Indonesia,Asia,Southeast Asia,1904569,1945,212107000,68,84982,215002,Indonesia,Republic,Abdurrahman Wahid,939,ID,400.6562725,111.3674537,-60%,Independent,Jakarta,All Clean
+IND,India,Asia,Southern and Central Asia,3287263,1947,1013662000,62.5,447114,430572,Bharat/India,Federal Republic,Kocheril Raman Narayanan,1109,IN,441.0878577,308.360481,4%,Independent,New Delhi,All Clean
+IOT,British Indian Ocean Territory,Africa,Eastern Africa,78,,,,,,British Indian Ocean Territory,Dependent Territory of the UK,Elisabeth II,,IO, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+IRL,Ireland,Europe,British Islands,70273,1921,3775100,76.8,75921,73132,Ireland/Éire,Republic,Mary McAleese,1447,IE,20110.99044,53.72049009,4%,Independent,Dublin,All Clean
+IRN,Iran,Asia,Southern and Central Asia,1648195,1906,67702000,69.7,195746,160151,Iran,Islamic Republic,Ali Mohammad Khatami-Ardakani,1380,IR,2891.288293,41.0764503,22%,Independent,Teheran,All Clean
+IRQ,Iraq,Asia,Middle East,438317,1932,23115000,66.5,11500,,Al-´Iraq,Republic,Saddam Hussein al-Takriti,1365,IQ,497.5124378,52.73580536, ,Independent,Baghdad,GNPOld:0
+ISL,Iceland,Europe,Nordic Countries,103000,1944,279000,79.4,8255,7474,Ísland,Republic,Ólafur Ragnar Grímsson,1449,IS,29587.81362,2.708737864,10%,Independent,Reykjavík,All Clean
+ISR,Israel,Asia,Middle East,21056,1948,6217000,78.6,97477,98577,Yisra’el/Isra’il,Republic,Moshe Katzav,1450,IL,15679.10568,295.2602584,-1%,Independent,Jerusalem,All Clean
+ITA,Italy,Europe,Southern Europe,301316,1861,57680000,79,1161755,1145372,Italia,Republic,Carlo Azeglio Ciampi,1464,IT,20141.3835,191.4269405,1%,Independent,Roma,All Clean
+JAM,Jamaica,North America,Caribbean,10990,1962,2583000,75.2,6871,6722,Jamaica,Constitutional Monarchy,Elisabeth II,1530,JM,2660.085172,235.0318471,2%,Independent,Kingston,All Clean
+JOR,Jordan,Asia,Middle East,88946,1946,5083000,77.4,7526,7051,Al-Urdunn,Constitutional Monarchy,Abdullah II,1786,JO,1480.62168,57.14703303,7%,Independent,Amman,All Clean
+JPN,Japan,Asia,Eastern Asia,377829,1952,126714000,80.7,3787042,4192638,Nihon/Nippon,Constitutional Monarchy,Akihito,1532,JP,29886.53187,335.373939,-10%,Independent,Tokyo,All Clean
+KAZ,Kazakstan,Asia,Southern and Central Asia,2724900,1991,16223000,63.2,24375,23383,Qazaqstan,Republic,Nursultan Nazarbajev,1864,KZ,1502.496456,5.953612977,4%,Independent,Astana,All Clean
+KEN,Kenya,Africa,Eastern Africa,580367,1963,30080000,48,9217,10241,Kenya,Republic,Daniel arap Moi,1881,KE,306.4162234,51.82927355,-10%,Independent,Nairobi,All Clean
+KGZ,Kyrgyzstan,Asia,Southern and Central Asia,199900,1991,4699000,63.4,1626,1767,Kyrgyzstan,Republic,Askar Akajev,2253,KG,346.0310704,23.50675338,-8%,Independent,Bishkek,All Clean
+KHM,Cambodia,Asia,Southeast Asia,181035,1953,11168000,56.5,5121,5670,Kâmpuchéa,Constitutional Monarchy,Norodom Sihanouk,1800,KH,458.5422636,61.68972851,-10%,Independent,Phnom Penh,All Clean
+KIR,Kiribati,Oceania,Micronesia,726,1979,83000,59.8,40.7,,Kiribati,Republic,Teburoro Tito,2256,KI,490.3614458,114.3250689, ,Independent,Bairiki,GNPOld:0
+KNA,Saint Kitts and Nevis,North America,Caribbean,261,1983,38000,70.7,299,,Saint Kitts and Nevis,Constitutional Monarchy,Elisabeth II,3064,KN,7868.421053,145.5938697, ,Independent,Basseterre,GNPOld:0
+KOR,South Korea,Asia,Eastern Asia,99434,1948,46844000,74.4,320749,442544,Taehan Min’guk (Namhan),Republic,Kim Dae-jung,2331,KR,6847.173597,471.1064626,-28%,Independent,Seoul,All Clean
+KWT,Kuwait,Asia,Middle East,17818,1961,1972000,76.1,27037,30373,Al-Kuwayt,Constitutional Monarchy (Emirate),Jabir al-Ahmad al-Jabir al-Sabah,2429,KW,13710.44625,110.6745987,-11%,Independent,Kuwait,All Clean
+LAO,Laos,Asia,Southeast Asia,236800,1953,5433000,53.1,1292,1746,Lao,Republic,Khamtay Siphandone,2432,LA,237.8060004,22.94341216,-26%,Independent,Vientiane,All Clean
+LBN,Lebanon,Asia,Middle East,10400,1941,3282000,71.3,17121,15129,Lubnan,Republic,Émile Lahoud,2438,LB,5216.636197,315.5769231,13%,Independent,Beirut,All Clean
+LBR,Liberia,Africa,Western Africa,111369,1847,3154000,51,2012,,Liberia,Republic,Charles Taylor,2440,LR,637.9201015,28.32026866, ,Independent,Monrovia,GNPOld:0
+LBY,Libyan Arab Jamahiriya,Africa,Northern Africa,1759540,1951,5605000,75.5,44806,40562,Libiya,Socialistic State,Muammar al-Qadhafi,2441,LY,7993.933988,3.185491663,10%,Independent,Tripoli,All Clean
+LCA,Saint Lucia,North America,Caribbean,622,1979,154000,72.3,571,,Saint Lucia,Constitutional Monarchy,Elisabeth II,3065,LC,3707.792208,247.5884244, ,Independent,Castries,GNPOld:0
+LIE,Liechtenstein,Europe,Western Europe,160,1806,32300,78.8,1119,1084,Liechtenstein,Constitutional Monarchy,Hans-Adam II,2446,LI,34643.96285,201.875,3%,Independent,Vaduz,All Clean
+LKA,Sri Lanka,Asia,Southern and Central Asia,65610,1948,18827000,71.8,15706,15091,Sri Lanka/Ilankai,Republic,Chandrika Kumaratunga,3217,LK,834.2274393,286.9532084,4%,Independent,Colombo,All Clean
+LSO,Lesotho,Africa,Southern Africa,30355,1966,2153000,50.8,1061,1161,Lesotho,Constitutional Monarchy,Letsie III,2437,LS,492.8007431,70.92735958,-9%,Independent,Maseru,All Clean
+LTU,Lithuania,Europe,Baltic Countries,65301,1991,3698500,69.1,10692,9585,Lietuva,Republic,Valdas Adamkus,2447,LT,2890.901717,56.63772377,12%,Independent,Vilnius,All Clean
+LUX,Luxembourg,Europe,Western Europe,2586,1867,435700,77.1,16321,15519,Luxembourg/Lëtzebuerg,Constitutional Monarchy,Henri,2452,LU,37459.26096,168.4841454,5%,Independent,Luxembourg [Luxemburg/Lëtzebuerg],All Clean
+LVA,Latvia,Europe,Baltic Countries,64589,1991,2424200,68.4,6398,5639,Latvija,Republic,Vaira Vike-Freiberga,2434,LV,2639.221186,37.53270681,13%,Independent,Riga,All Clean
+MAC,Macao,Asia,Eastern Asia,18,,473000,81.6,5749,5940,Macau/Aomen,Special Administrative Region of China,Jiang Zemin,2454,MO,12154.33404,26277.77778,-3%,Territory,Macao,IndepYear:0 
+MAR,Morocco,Africa,Northern Africa,446550,1956,28351000,69.1,36124,33514,Al-Maghrib,Constitutional Monarchy,Mohammed VI,2486,MA,1274.170223,63.488971,8%,Independent,Rabat,All Clean
+MCO,Monaco,Europe,Western Europe,1.5,1861,34000,78.8,776,,Monaco,Constitutional Monarchy,Rainier III,2695,MC,22823.52941,22666.66667, ,Independent,Monaco-Ville,GNPOld:0
+MDA,Moldova,Europe,Eastern Europe,33851,1991,4380000,64.5,1579,1872,Moldova,Republic,Vladimir Voronin,2690,MD,360.5022831,129.3905645,-16%,Independent,Chisinau,All Clean
+MDG,Madagascar,Africa,Eastern Africa,587041,1960,15942000,55,3750,3545,Madagasikara/Madagascar,Federal Republic,Didier Ratsiraka,2455,MG,235.2277004,27.15653591,6%,Independent,Antananarivo,All Clean
+MDV,Maldives,Asia,Southern and Central Asia,298,1965,286000,62.2,199,,Dhivehi Raajje/Maldives,Republic,Maumoon Abdul Gayoom,2463,MV,695.8041958,959.7315436, ,Independent,Male,GNPOld:0
+MEX,Mexico,North America,Central America,1958201,1810,98881000,71.5,414972,401461,México,Federal Republic,Vicente Fox Quesada,2515,MX,4196.680859,50.49583776,3%,Independent,Ciudad de México,All Clean
+MHL,Marshall Islands,Oceania,Micronesia,181,1990,64000,65.5,97,,Marshall Islands/Majol,Republic,Kessai Note,2507,MH,1515.625,353.5911602, ,Independent,Dalap-Uliga-Darrit,GNPOld:0
+MKD,Macedonia,Europe,Southern Europe,25713,1991,2024000,73.8,1694,1915,Makedonija,Republic,Boris Trajkovski,2460,MK,836.9565217,78.71504686,-12%,Independent,Skopje,All Clean
+MLI,Mali,Africa,Western Africa,1240192,1960,11234000,46.7,2642,2453,Mali,Republic,Alpha Oumar Konaré,2482,ML,235.1789211,9.058274848,8%,Independent,Bamako,All Clean
+MLT,Malta,Europe,Southern Europe,316,1964,380200,77.9,3512,3338,Malta,Republic,Guido de Marco,2484,MT,9237.243556,1203.164557,5%,Independent,Valletta,All Clean
+MMR,Myanmar,Asia,Southeast Asia,676578,1948,45611000,54.9,180375,171028,Myanma Pye,Republic,kenraali Than Shwe,2710,MM,3954.638136,67.41425231,5%,Independent,Rangoon (Yangon),All Clean
+MNG,Mongolia,Asia,Eastern Asia,1566500,1921,2662000,67.3,1043,933,Mongol Uls,Republic,Natsagiin Bagabandi,2696,MN,391.8106687,1.699329716,12%,Independent,Ulan Bator,All Clean
+MNP,Northern Mariana Islands,Oceania,Micronesia,464,,78000,75.5,633,601.4,Northern Mariana Islands,Commonwealth of the US,George W. Bush,2913,MP,8115.384615,168.1034483,5%,Territory,Garapan,IndepYear:0 
+MOZ,Mozambique,Africa,Eastern Africa,801590,1975,19680000,37.5,2891,2711,Moçambique,Republic,Joaquím A. Chissano,2698,MZ,146.9004065,24.55120448,7%,Independent,Maputo,All Clean
+MRT,Mauritania,Africa,Western Africa,1025520,1960,2670000,50.8,998,1081,Muritaniya/Mauritanie,Republic,Maaouiya Ould Sid´Ahmad Taya,2509,MR,373.7827715,2.60355722,-8%,Independent,Nouakchott,All Clean
+MSR,Montserrat,North America,Caribbean,102,,11000,78,109,,Montserrat,Dependent Territory of the UK,Elisabeth II,2697,MS,9909.090909,107.8431373, ,Territory,Plymouth,IndepYear:0 GNPOld:0
+MTQ,Martinique,North America,Caribbean,1102,,395000,78.3,2731,2559,Martinique,Overseas Department of France,Jacques Chirac,2508,MQ,6913.924051,358.4392015,7%,Territory,Fort-de-France,IndepYear:0 
+MUS,Mauritius,Africa,Eastern Africa,2040,1968,1158000,71,4251,4186,Mauritius,Republic,Cassam Uteem,2511,MU,3670.984456,567.6470588,2%,Independent,Port-Louis,All Clean
+MWI,Malawi,Africa,Eastern Africa,118484,1964,10925000,37.6,1687,2527,Malawi,Republic,Bakili Muluzi,2462,MW,154.416476,92.20654266,-33%,Independent,Lilongwe,All Clean
+MYS,Malaysia,Asia,Southeast Asia,329758,1957,22244000,70.8,69213,97884,Malaysia,"Constitutional Monarchy, Federation",Salahuddin Abdul Aziz Shah Alhaj,2464,MY,3111.535695,67.45552799,-29%,Independent,Kuala Lumpur,All Clean
+MYT,Mayotte,Africa,Eastern Africa,373,,149000,59.5,466,442.7,Mayotte,Territorial Collectivity of France,Jacques Chirac,2514,YT,3127.516779,399.463807,5%,Territory,Mamoutzou,IndepYear:0 
+NAM,Namibia,Africa,Southern Africa,824292,1990,1726000,42.5,3101,3384,Namibia,Republic,Sam Nujoma,2726,NA,1796.639629,2.093918175,-8%,Independent,Windhoek,All Clean
+NCL,New Caledonia,Oceania,Melanesia,18575,,214000,72.8,3563,,Nouvelle-Calédonie,Nonmetropolitan Territory of France,Jacques Chirac,3493,NC,16649.53271,11.52086137, ,Territory,Nouméa,IndepYear:0 GNPOld:0
+NER,Niger,Africa,Western Africa,1267000,1960,10730000,41.3,1706,1580,Niger,Republic,Mamadou Tandja,2738,NE,158.9934762,8.468823994,8%,Independent,Niamey,All Clean
+NFK,Norfolk Island,Oceania,Australia and New Zealand,36,,2000,79.8,45,42.8,Norfolk Island,Territory of Australia,Elisabeth II,2806,NF,22500,55.55555556,5%,Territory,Kingston,IndepYear:0 
+NGA,Nigeria,Africa,Western Africa,923768,1960,111506000,51.6,65707,58623,Nigeria,Federal Republic,Olusegun Obasanjo,2754,NG,589.2687389,120.7077968,12%,Independent,Abuja,All Clean
+NIC,Nicaragua,North America,Central America,130000,1838,5074000,68.7,1988,2023,Nicaragua,Republic,Arnoldo Alemán Lacayo,2734,NI,391.8013402,39.03076923,-2%,Independent,Managua,All Clean
+NIU,Niue,Oceania,Polynesia,260,1974,2000,72,10,9.5,Niue,Nonmetropolitan Territory of New Zealand,Elisabeth II,2805,NU,5000,7.692307692,5%,Independent,Alofi,All Clean
+NLD,Netherlands,Europe,Western Europe,41526,1581,15864000,78.3,371362,360478,Nederland,Constitutional Monarchy,Beatrix,5,NL,23409.10237,382.0257188,3%,Independent,Amsterdam,All Clean
+NOR,Norway,Europe,Nordic Countries,323877,1905,4478500,78.7,145895,153370,Norge,Constitutional Monarchy,Harald V,2807,NO,32576.75561,13.8277803,-5%,Independent,Oslo,All Clean
+NPL,Nepal,Asia,Southern and Central Asia,147181,1769,23930000,57.8,4768,4837,Nepal,Constitutional Monarchy,Gyanendra Bir Bikram,2729,NP,199.2478061,162.5889211,-1%,Independent,Kathmandu,All Clean
+NRU,Nauru,Oceania,Micronesia,21,1968,12000,60.8,197,,Naoero/Nauru,Republic,Bernard Dowiyogo,2728,NR,16416.66667,571.4285714, ,Independent,Yaren,GNPOld:0
+NZL,New Zealand,Oceania,Australia and New Zealand,270534,1907,3862000,77.8,54669,64960,New Zealand/Aotearoa,Constitutional Monarchy,Elisabeth II,3499,NZ,14155.61885,14.27547,-16%,Independent,Wellington,All Clean
+OMN,Oman,Asia,Middle East,309500,1951,2542000,71.8,16904,16153,´Uman,Monarchy (Sultanate),Qabus ibn Sa´id,2821,OM,6649.881983,8.213247173,5%,Independent,Masqat,All Clean
+PAK,Pakistan,Asia,Southern and Central Asia,796095,1947,156483000,61.1,61289,58549,Pakistan,Republic,Mohammad Rafiq Tarar,2831,PK,391.6655483,196.5632242,5%,Independent,Islamabad,All Clean
+PAN,Panama,North America,Central America,75517,1903,2856000,75.5,9131,8700,Panamá,Republic,Mireya Elisa Moscoso Rodríguez,2882,PA,3197.128852,37.81929897,5%,Independent,Ciudad de Panamá,All Clean
+PCN,Pitcairn,Oceania,Polynesia,49,,50,77.7,1,0.9,Pitcairn,Dependent Territory of the UK,Elisabeth II,2912,PN,20000,1.020408163,11%,Territory,Adamstown,IndepYear:0 
+PER,Peru,South America,South America,1285216,1821,25662000,70,64140,65186,Perú/Piruw,Republic,Valentin Paniagua Corazao,2890,PE,2499.415478,19.96707168,-2%,Independent,Lima,All Clean
+PHL,Philippines,Asia,Southeast Asia,300000,1946,75967000,67.5,65107,82239,Pilipinas,Republic,Gloria Macapagal-Arroyo,766,PH,857.0431898,253.2233333,-21%,Independent,Manila,All Clean
+PLW,Palau,Oceania,Micronesia,459,1994,19000,68.6,105,,Belau/Palau,Republic,Kuniwo Nakamura,2881,PW,5526.315789,41.39433551, ,Independent,Koror,GNPOld:0
+PNG,Papua New Guinea,Oceania,Melanesia,462840,1975,4807000,63.1,4988,6328,Papua New Guinea/Papua Niugini,Constitutional Monarchy,Elisabeth II,2884,PG,1037.653422,10.38587849,-21%,Independent,Port Moresby,All Clean
+POL,Poland,Europe,Eastern Europe,323250,1918,38653600,73.2,151697,135636,Polska,Republic,Aleksander Kwasniewski,2928,PL,3924.524494,119.5780356,12%,Independent,Warszawa,All Clean
+PRI,Puerto Rico,North America,Caribbean,8875,,3869000,75.6,34100,32100,Puerto Rico,Commonwealth of the US,George W. Bush,2919,PR,8813.646937,435.943662,6%,Territory,San Juan,IndepYear:0 
+PRK,North Korea,Asia,Eastern Asia,120538,1948,24039000,70.7,5332,,Choson Minjujuui In´min Konghwaguk (Bukhan),Socialistic Republic,Kim Jong-il,2318,KP,221.8062315,199.4308849, ,Independent,Pyongyang,GNPOld:0
+PRT,Portugal,Europe,Southern Europe,91982,1143,9997600,75.8,105954,102133,Portugal,Republic,Jorge Sampãio,2914,PT,10597.94351,108.6908308,4%,Independent,Lisboa,All Clean
+PRY,Paraguay,South America,South America,406752,1811,5496000,73.7,8444,9555,Paraguay,Republic,Luis Ángel González Macchi,2885,PY,1536.390102,13.51191881,-12%,Independent,Asunción,All Clean
+PSE,Palestine,Asia,Middle East,6257,1988,3101000,71.4,4173,,Filastin,Autonomous Area,Yasser (Yasir) Arafat,4074,PS,1345.694937,495.6049225, ,Independent,Gaza,GNPOld:0
+PYF,French Polynesia,Oceania,Polynesia,4000,,235000,74.8,818,781,Polynésie française,Nonmetropolitan Territory of France,Jacques Chirac,3016,PF,3480.851064,58.75,5%,Territory,Papeete,IndepYear:0 
+QAT,Qatar,Asia,Middle East,11000,1971,599000,72.4,9472,8920,Qatar,Monarchy,Hamad ibn Khalifa al-Thani,2973,QA,15813.0217,54.45454545,6%,Independent,Doha,All Clean
+REU,Réunion,Africa,Eastern Africa,2510,,699000,72.7,8287,7988,Réunion,Overseas Department of France,Jacques Chirac,3017,RE,11855.50787,278.4860558,4%,Territory,Saint-Denis,IndepYear:0 
+ROM,Romania,Europe,Eastern Europe,238391,1878,22455500,69.9,38158,34843,România,Republic,Ion Iliescu,3018,RO,1699.271893,94.19608962,10%,Independent,Bucuresti,All Clean
+RUS,Russian Federation,Europe,Eastern Europe,17075400,1991,146934000,67.2,276608,442989,Rossija,Federal Republic,Vladimir Putin,3580,RU,1882.532293,8.605010717,-38%,Independent,Moscow,All Clean
+RWA,Rwanda,Africa,Eastern Africa,26338,1962,7733000,39.3,2036,1863,Rwanda/Urwanda,Republic,Paul Kagame,3047,RW,263.2872107,293.6061964,9%,Independent,Kigali,All Clean
+SAU,Saudi Arabia,Asia,Middle East,2149690,1932,21607000,67.8,137635,146171,Al-´Arabiya as-Sa´udiya,Monarchy,Fahd ibn Abdul-Aziz al-Sa´ud,3173,SA,6369.926413,10.05121669,-6%,Independent,Riyadh,All Clean
+SDN,Sudan,Africa,Northern Africa,2505813,1956,29490000,56.6,10162,,As-Sudan,Islamic Republic,Omar Hassan Ahmad al-Bashir,3225,SD,344.5913869,11.76863557, ,Independent,Khartum,GNPOld:0
+SEN,Senegal,Africa,Western Africa,196722,1960,9481000,62.2,4787,4542,Sénégal/Sounougal,Republic,Abdoulaye Wade,3198,SN,504.9045459,48.19491465,5%,Independent,Dakar,All Clean
+SGP,Singapore,Asia,Southeast Asia,618,1965,3567000,80.1,86503,96318,Singapore/Singapura/Xinjiapo/Singapur,Republic,Sellapan Rama Nathan,3208,SG,24250.91113,5771.84466,-10%,Independent,Singapore,All Clean
+SGS,South Georgia and the South Sandwich Islands,Antarctica,Antarctica,3903,,,,,,South Georgia and the South Sandwich Islands,Dependent Territory of the UK,Elisabeth II,,GS, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+SHN,Saint Helena,Africa,Western Africa,314,,6000,76.8,18,17.1,Saint Helena,Dependent Territory of the UK,Elisabeth II,3063,SH,3000,19.10828025,5%,Territory,Jamestown,IndepYear:0 
+SJM,Svalbard and Jan Mayen,Europe,Nordic Countries,62422,,3200,78.7,50,47.5,Svalbard og Jan Mayen,Dependent Territory of Norway,Harald V,938,SJ,15625,0.051263977,5%,Territory,Longyearbyen,IndepYear:0 
+SLB,Solomon Islands,Oceania,Melanesia,28896,1978,444000,71.3,182,220,Solomon Islands,Constitutional Monarchy,Elisabeth II,3161,SB,409.9099099,15.3654485,-17%,Independent,Honiara,All Clean
+SLE,Sierra Leone,Africa,Western Africa,71740,1961,4854000,45.3,746,858,Sierra Leone,Republic,Ahmed Tejan Kabbah,3207,SL,153.6876803,67.66099805,-13%,Independent,Freetown,All Clean
+SLV,El Salvador,North America,Central America,21041,1841,6276000,69.7,11863,11203,El Salvador,Republic,Francisco Guillermo Flores Pérez,645,SV,1890.216699,298.2747968,6%,Independent,San Salvador,All Clean
+SMR,San Marino,Europe,Southern Europe,61,885,27000,81.1,510,,San Marino,Republic,,3171,SM,18888.88889,442.6229508, ,Independent,San Marino,GNPOld:0
+SOM,Somalia,Africa,Eastern Africa,637657,1960,10097000,46.2,935,,Soomaaliya,Republic,Abdiqassim Salad Hassan,3214,SO,92.6017629,15.83453173, ,Independent,Mogadishu,GNPOld:0
+SPM,Saint Pierre and Miquelon,North America,North America,242,,7000,77.6,106,100.7,Saint-Pierre-et-Miquelon,Territorial Collectivity of France,Jacques Chirac,3067,PM,15142.85714,28.92561983,5%,Territory,Saint-Pierre,IndepYear:0 
+STP,Sao Tome and Principe,Africa,Central Africa,964,1975,147000,65.3,6,,São Tomé e Príncipe,Republic,Miguel Trovoada,3172,ST,40.81632653,152.4896266, ,Independent,São Tomé,GNPOld:0
+SUR,Suriname,South America,South America,163265,1975,417000,71.4,870,706,Suriname,Republic,Ronald Venetiaan,3243,SR,2086.330935,2.554129789,23%,Independent,Paramaribo,All Clean
+SVK,Slovakia,Europe,Eastern Europe,49012,1993,5398700,73.7,20594,19452,Slovensko,Republic,Rudolf Schuster,3209,SK,3814.622039,110.1505754,6%,Independent,Bratislava,All Clean
+SVN,Slovenia,Europe,Southern Europe,20256,1991,1987800,74.9,19756,18202,Slovenija,Republic,Milan Kucan,3212,SI,9938.625616,98.13388626,9%,Independent,Ljubljana,All Clean
+SWE,Sweden,Europe,Nordic Countries,449964,836,8861400,79.6,226492,227757,Sverige,Constitutional Monarchy,Carl XVI Gustaf,3048,SE,25559.39242,19.69357549,-1%,Independent,Stockholm,All Clean
+SWZ,Swaziland,Africa,Southern Africa,17364,1968,1008000,40.4,1206,1312,kaNgwane,Monarchy,Mswati III,3244,SZ,1196.428571,58.05114029,-8%,Independent,Mbabane,All Clean
+SYC,Seychelles,Africa,Eastern Africa,455,1976,77000,70.4,536,539,Sesel/Seychelles,Republic,France-Albert René,3206,SC,6961.038961,169.2307692,-1%,Independent,Victoria,All Clean
+SYR,Syria,Asia,Middle East,185180,1941,16125000,68.5,65984,64926,Suriya,Republic,Bashar al-Assad,3250,SY,4092.031008,87.07743817,2%,Independent,Damascus,All Clean
+TCA,Turks and Caicos Islands,North America,Caribbean,430,,17000,73.3,96,,The Turks and Caicos Islands,Dependent Territory of the UK,Elisabeth II,3423,TC,5647.058824,39.53488372, ,Territory,Cockburn Town,IndepYear:0 GNPOld:0
+TCD,Chad,Africa,Central Africa,1284000,1960,7651000,50.5,1208,1102,Tchad/Tshad,Republic,Idriss Déby,3337,TD,157.8878578,5.958722741,10%,Independent,N´Djaména,All Clean
+TGO,Togo,Africa,Western Africa,56785,1960,4629000,54.7,1449,1400,Togo,Republic,Gnassingbé Eyadéma,3332,TG,313.0265716,81.51800652,4%,Independent,Lomé,All Clean
+THA,Thailand,Asia,Southeast Asia,513115,1350,61399000,68.6,116416,153907,Prathet Thai,Constitutional Monarchy,Bhumibol Adulyadej,3320,TH,1896.056939,119.6593356,-24%,Independent,Bangkok,All Clean
+TJK,Tajikistan,Asia,Southern and Central Asia,143100,1991,6188000,64.1,1990,1056,Toçikiston,Republic,Emomali Rahmonov,3261,TJ,321.5901745,43.24248777,88%,Independent,Dushanbe,All Clean
+TKL,Tokelau,Oceania,Polynesia,12,,2000,73,5,4.8,Tokelau,Nonmetropolitan Territory of New Zealand,Elisabeth II,3333,TK,2500,166.6666667,4%,Territory,Fakaofo,IndepYear:0 
+TKM,Turkmenistan,Asia,Southern and Central Asia,488100,1991,4459000,60.9,4397,2000,Türkmenostan,Republic,Saparmurad Nijazov,3419,TM,986.0955371,9.135423069,120%,Independent,Ashgabat,All Clean
+TMP,East Timor,Asia,Southeast Asia,14874,2002,885000,46,390,370.5,Timor Timur,Administrated by the UN,José Alexandre Gusmão,1522,TP,440.6779661,59.49979831,5%,Independent,Dili,All Clean
+TON,Tonga,Oceania,Polynesia,650,1970,99000,67.9,146,170,Tonga,Monarchy,Taufa'ahau Tupou IV,3334,TO,1474.747475,152.3076923,-14%,Independent,Nuku´alofa,All Clean
+TTO,Trinidad and Tobago,North America,Caribbean,5130,1962,1295000,68,6232,5867,Trinidad and Tobago,Republic,Arthur N. R. Robinson,3336,TT,4812.355212,252.4366472,6%,Independent,Port-of-Spain,All Clean
+TUN,Tunisia,Africa,Northern Africa,163610,1956,9586000,73.7,20026,18898,Tunis/Tunisie,Republic,Zine al-Abidine Ben Ali,3349,TN,2089.088254,58.5905507,6%,Independent,Tunis,All Clean
+TUR,Turkey,Asia,Middle East,774815,1923,66591000,71,210721,189122,Türkiye,Republic,Ahmet Necdet Sezer,3358,TR,3164.406601,85.94438672,11%,Independent,Ankara,All Clean
+TUV,Tuvalu,Oceania,Polynesia,26,1978,12000,66.3,6,,Tuvalu,Constitutional Monarchy,Elisabeth II,3424,TV,500,461.5384615, ,Independent,Funafuti,GNPOld:0
+TWN,Taiwan,Asia,Eastern Asia,36188,1945,22256000,76.4,256254,263451,T’ai-wan,Republic,Chen Shui-bian,3263,TW,11513.92883,615.0105007,-3%,Independent,Taipei,All Clean
+TZA,Tanzania,Africa,Eastern Africa,883749,1961,33517000,52.3,8005,7388,Tanzania,Republic,Benjamin William Mkapa,3306,TZ,238.8340245,37.92592693,8%,Independent,Dodoma,All Clean
+UGA,Uganda,Africa,Eastern Africa,241038,1962,21778000,42.9,6313,6887,Uganda,Republic,Yoweri Museveni,3425,UG,289.8796951,90.35089903,-8%,Independent,Kampala,All Clean
+UKR,Ukraine,Europe,Eastern Europe,603700,1991,50456000,66,42168,49677,Ukrajina,Republic,Leonid Kutšma,3426,UA,835.7380688,83.57793606,-15%,Independent,Kyiv,All Clean
+UMI,United States Minor Outlying Islands,Oceania,Micronesia/Caribbean,16,,,,,,United States Minor Outlying Islands,Dependent Territory of the US,George W. Bush,,UM, ,, ,Territory,No Capital,IndepYear:0 Pop:0 LifeExp:0 GNP:0 GNPOld:0
+URY,Uruguay,South America,South America,175016,1828,3337000,75.2,20831,19967,Uruguay,Republic,Jorge Batlle Ibáñez,3492,UY,6242.433323,19.06682818,4%,Independent,Montevideo,All Clean
+USA,United States,North America,North America,9363520,1776,278357000,77.1,8510700,8110900,United States,Federal Republic,George W. Bush,3813,US,30574.7655,29.72781603,5%,Independent,Washington,All Clean
+UZB,Uzbekistan,Asia,Southern and Central Asia,447400,1991,24318000,63.7,14194,21300,Uzbekiston,Republic,Islam Karimov,3503,UZ,583.6828687,54.3540456,-33%,Independent,Toskent,All Clean
+VAT,Holy See (Vatican City State),Europe,Southern Europe,0.4,1929,1000,79,9,,Santa Sede/Città del Vaticano,Independent Church State,Johannes Paavali II,3538,VA,9000,2500, ,Independent,Città del Vaticano,GNPOld:0
+VCT,Saint Vincent and the Grenadines,North America,Caribbean,388,1979,114000,72.3,285,,Saint Vincent and the Grenadines,Constitutional Monarchy,Elisabeth II,3066,VC,2500,293.814433, ,Independent,Kingstown,GNPOld:0
+VEN,Venezuela,South America,South America,912050,1811,24170000,73.1,95023,88434,Venezuela,Federal Republic,Hugo Chávez Frías,3539,VE,3931.443939,26.50074009,7%,Independent,Caracas,All Clean
+VGB,"Virgin Islands, British",North America,Caribbean,151,,21000,75.4,612,573,British Virgin Islands,Dependent Territory of the UK,Elisabeth II,537,VG,29142.85714,139.0728477,7%,Territory,Road Town,IndepYear:0 
+VIR,"Virgin Islands, U.S.",North America,Caribbean,347,,93000,78.1,3500,3325,Virgin Islands of the United States,US Territory,George W. Bush,4067,VI,37634.4086,268.0115274,5%,Territory,Charlotte Amalie,IndepYear:0 
+VNM,Vietnam,Asia,Southeast Asia,331689,1945,79832000,69.3,21929,22834,Viêt Nam,Socialistic Republic,Trân Duc Luong,3770,VN,274.6893476,240.6832907,-4%,Independent,Hanoi,All Clean
+VUT,Vanuatu,Oceania,Melanesia,12189,1980,190000,60.6,261,246,Vanuatu,Republic,John Bani,3537,VU,1373.684211,15.58782509,6%,Independent,Port-Vila,All Clean
+WLF,Wallis and Futuna,Oceania,Polynesia,200,,15000,75,60,57,Wallis-et-Futuna,Nonmetropolitan Territory of France,Jacques Chirac,3536,WF,4000,75,5%,Territory,Mata-Utu,IndepYear:0 
+WSM,Samoa,Oceania,Polynesia,2831,1962,180000,69.2,141,157,Samoa,Parlementary Monarchy,Malietoa Tanumafili II,3169,WS,783.3333333,63.58177323,-10%,Independent,Apia,All Clean
+YEM,Yemen,Asia,Middle East,527968,1918,18112000,59.8,6041,5729,Al-Yaman,Republic,Ali Abdallah Salih,1780,YE,333.5357774,34.3051094,5%,Independent,Sanaa,All Clean
+YUG,Yugoslavia,Europe,Southern Europe,102173,1918,10640000,72.4,17000,,Jugoslavija,Federal Republic,Vojislav Koštunica,1792,YU,1597.744361,104.1371008, ,Independent,Beograd,GNPOld:0
+ZAF,South Africa,Africa,Southern Africa,1221037,1910,40377000,51.1,116729,129092,South Africa,Republic,Thabo Mbeki,716,ZA,2890.977537,33.06779401,-10%,Independent,Pretoria,All Clean
+ZMB,Zambia,Africa,Eastern Africa,752618,1964,9169000,37.2,3377,3922,Zambia,Republic,Frederick Chiluba,3162,ZM,368.3062493,12.18280721,-14%,Independent,Lusaka,All Clean
+ZWE,Zimbabwe,Africa,Eastern Africa,390757,1980,11669000,37.8,5951,8670,Zimbabwe,Republic,Robert G. Mugabe,4068,ZW,509.9837175,29.86254885,-31%,Independent,Harare,All Clean
