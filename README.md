@@ -14,7 +14,7 @@ To perform an end-to-end analysis of global demographics, economic performance (
 * Which English-speaking countries (`≥ 10%` speakers) offer the strongest combination of high GNP per capita and high life expectancy for market expansion?
 
 ### Dashboard Interface & SQL Script
-* [Interactive Power BI File (.pbix)](World_Analysis.pbix)
+* [Interactive Power BI File (.pbix)](World%20Analysis.pbix)
 * [MySQL Database & Analytical Queries (.sql)](World_Analysis.sql)
 
 ### Process
