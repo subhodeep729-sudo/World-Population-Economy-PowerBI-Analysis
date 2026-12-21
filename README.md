@@ -37,6 +37,7 @@ Firstly, cleaned and standardized all three tables (`country`, `city`, and `coun
 ### 5. Country Details
 ![Country Details](Country_Details.png)
 
+
 ## Project Insight
 The global population totals **6.08 billion** across **239** countries and territories, with **Asia** accounting for **61.0% (3.71 billion)** of the world's inhabitants, followed by **Africa (0.78 billion)** and **Europe (0.73 billion)**[cite: 18]. Worldwide average life expectancy stands at **66.95 years**, while global GNP per capita averages **$4.83K** and urban dwellers represent **23.52%** of the total population[cite: 18]. Among major urban centers, **Mumbai (10.5M)** ranks as the world's most populous city, closely followed by **Seoul (10.0M)** and **São Paulo (10.0M)**, with several major economies having commercial hubs larger than their administrative capitals[cite: 18]. Linguistically, out of **5.81 billion** estimated speakers, **Chinese (1.19 billion)**, **Hindi (0.41 billion)**, **Spanish (0.36 billion)**, and **English (0.35 billion)** lead global communication, and **69.67% (4.05 billion)** of total speakers converse in an official national language[cite: 18].
 
